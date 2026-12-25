@@ -3,7 +3,7 @@
 **Unleash the Human in You.** This week you build, break and fix your first circuits.
 Every assignment is checked by a script, so you know your score before you push.
 
-Name: [Your name]    College: [College]    Pair partner: [Partner name]
+Name: M G HARINI    College: Dr.Mahalingam College Of Engineering and Technology    Pair partner: None
 
 ## How to work
 
@@ -60,4 +60,4 @@ on the panchayat office wall and switches the pump.
 
 ## Forge Code
 
-> I will build honestly, own my bugs, test like lives depend on it, respect my teammates and others' work, and share what I learn. - [Your name], [Date]
+> I will build honestly, own my bugs, test like lives depend on it, respect my teammates and others' work, and share what I learn. - M G HARINI, 25.12.2026

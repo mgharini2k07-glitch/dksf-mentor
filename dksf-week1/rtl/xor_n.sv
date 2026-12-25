@@ -3,5 +3,10 @@
 // No assign, no always, no operators. Fewest gates wins the leaderboard.
 // -----------------------------------------------------------------------------
 module xor_n (input logic a, input logic b, output logic y);
-  // TODO: instantiate nand2 gates, e.g.  nand2 g1 (.a(a), .b(b), .y(n1));
+    logic n1, n2, n3;
+
+  nand2 g1 (.a(a),  .b(b),  .y(n1));
+  nand2 g2 (.a(a),  .b(n1), .y(n2));
+  nand2 g3 (.a(b),  .b(n1), .y(n3));
+  nand2 g4 (.a(n2), .b(n3), .y(y));
 endmodule
