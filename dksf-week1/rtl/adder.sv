@@ -1,18 +1,16 @@
-// -----------------------------------------------------------------------------
-// A1 adder: W-bit adder with carry in and carry out.
-// Spec: {cout, sum} = a + b + cin, for every input, for any W >= 1.
-// STARTER CODE: this compiles, but it hides a bug. Find it with the checker,
-// log it in DEBUG.md, then fix it.
-// -----------------------------------------------------------------------------
+// A1 adder: W-bit addition with carry-in and carry-out.
 module adder #(parameter int W = 4) (
-  input  logic [W-1:0] a,
-  input  logic [W-1:0] b,
-  input  logic         cin,
+  input logic [W-1:0] a,
+  input logic [W-1:0] b,
+  input logic cin,
   output logic [W-1:0] sum,
-  output logic         cout
+  output logic cout
 );
-  logic [W-1:0] full;
-  assign full = a + b + cin;
-  assign sum  = full;
-  assign cout = full[W-1];
+
+  logic [W:0] full;
+
+  assign full = {1'b0, a} + {1'b0, b} + {{W{1'b0}}, cin};
+  assign sum  = full[W-1:0];
+  assign cout = full[W];
+
 endmodule
