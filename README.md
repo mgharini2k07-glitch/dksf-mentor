@@ -8,8 +8,8 @@ This will be the readme for initial assignments
 - KARTHISWARAN R
 - DHANASRI A
 - SUDHARSON P V
-- Suriya Prasanth M 
-- HARINI M G 
+- Suriya Prasanth M
+- HARINI M G
 - GOWTHAM S
 - DHIRAJ J S
 - Manojit Das
